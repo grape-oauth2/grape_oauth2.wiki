@@ -10,4 +10,6 @@ More info:
 
 ## Demo app
 
-You can find an example app in the _spec/dummy_ directory for the different ORMs.
+You can find an example apps in the _spec/dummy_ directory for the different ORMs.
+
+Or [take a look at the real app](https://github.com/grape-oauth2/grape-oauth2-sample) using Grape, GrapeOAuth2, ActiveRecord 5, Dotenv and other gems.
