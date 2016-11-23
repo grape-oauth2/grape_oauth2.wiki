@@ -11,7 +11,11 @@ class JWTGenerator
   def self.generate(attributes = {}, options = {})
     JWT.encode(attributes, HMAC_SECRET, 'HS256')
 
-    # JWT.encode(attributes, nil, 'none') - if you don't need encrypting
+    # You can provide custom secrets if you need:
+    #   JWT.encode(attributes, options[:secret], 'HS256')
+    #
+    # or skip any encrypting at all:
+    #   JWT.encode(attributes, nil, 'none')
     #
     # @see https://github.com/jwt/ruby-jwt for more examples
   end
