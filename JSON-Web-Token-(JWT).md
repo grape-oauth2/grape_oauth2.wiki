@@ -24,10 +24,12 @@ end
 
 And set it as a token generator class in the GrapeOAuth2 config:
 
+```ruby
 GrapeOAuth2.configure do |config|
   # ...
 
   config.token_generator_class_name = 'JWTGenerator'
 end
+```
 
 That all!
