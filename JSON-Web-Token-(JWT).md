@@ -32,4 +32,4 @@ GrapeOAuth2.configure do |config|
 end
 ```
 
-That all!
+That's all!
