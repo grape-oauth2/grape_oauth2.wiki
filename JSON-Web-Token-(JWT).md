@@ -1,0 +1,29 @@
+If you wanna use JSON Web Tokens as a value for your Access Tokens, than you need to implement your custom Token Generator. First of all add [jwt gem](https://github.com/jwt/ruby-jwt) to your Gemfile:
+
+`gem 'jwt'`
+
+If will do the main work for us in accordance to [RFC 7519](https://tools.ietf.org/html/rfc7519) standard. Now define custom token generator class:
+
+```ruby
+class JWTGenerator
+  HMAC_SECRET = '1d62ada3461$a091c38c95c!0388c8a1a2'.freeze
+
+  def self.generate(attributes = {}, options = {})
+    JWT.encode(attributes, HMAC_SECRET, 'HS256')
+
+    # JWT.encode(attributes, nil, 'none') - if you don't need encrypting
+    #
+    # @see https://github.com/jwt/ruby-jwt for more examples
+  end
+end
+```
+
+And set it as a token generator class in the GrapeOAuth2 config:
+
+GrapeOAuth2.configure do |config|
+  # ...
+
+  config.token_generator_class_name = 'JWTGenerator'
+end
+
+That all!
