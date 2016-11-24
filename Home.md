@@ -14,7 +14,7 @@ More info:
 
 You can find an example apps for the different ORMs in the _spec/dummy_ directory.
 
-Or [take a look at the real app](https://github.com/grape-oauth2/grape-oauth2-sample) using Grape, GrapeOAuth2, ActiveRecord 5, Dotenv and other gems.
+Or [take a look at the real app](https://github.com/grape-oauth2/grape-oauth2-sample) using **Grape, GrapeOAuth2, ActiveRecord 5, pg, Dotenv** and other gems.
 
 ## Contributing
 
