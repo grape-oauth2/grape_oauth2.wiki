@@ -11,11 +11,15 @@ gem 'rack-cors', require: 'rack/cors'
 In `config.ru` of your project configure `Rack::Cors` as follows:
 
 ```ruby
+require 'rack/cors'
+
 # ...
 
-allow do
-  origins '*'
-  resource '*', headers: :any, methods: [:get, :post, :put, :delete, :options]
+use Rack::Cors do
+  allow do
+    origins '*'
+    resource '*', headers: :any, methods: [:get, :post, :put, :delete, :options]
+  end
 end
 ```
 
