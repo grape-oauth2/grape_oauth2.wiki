@@ -18,7 +18,7 @@ Or [take a look at the real app](https://github.com/grape-oauth2/grape-oauth2-sa
 
 ## Contributing
 
-You are very welcome to help improve alpha_card if you have suggestions for features that other people can use.
+You are very welcome to help improve `Grape::OAuth2` if you have suggestions for features that other people can use.
 
 To contribute:
 
