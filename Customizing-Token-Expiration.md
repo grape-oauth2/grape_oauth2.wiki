@@ -8,11 +8,11 @@ GrapeOAuth2.configure do |config|
 end
 ```
 
-If you set the option to `nil` the Access Token will never expire.
+If you set the option to `nil` the Access Token **will never expire**!
 
 ## Authorization Code
 
-By default, Authorization Code expires in 30 minutes (1800 seconds). You can change this setting in the gem configuration:
+By default, Authorization Code expires in 30 minutes (1800 seconds). You can change this setting in the configuration:
 
 ``` ruby
 GrapeOAuth2.configure do |config|
