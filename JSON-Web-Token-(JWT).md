@@ -8,14 +8,16 @@ If will do the main work for us in accordance to [RFC 7519](https://tools.ietf.o
 class JWTGenerator
   HMAC_SECRET = '1d62ada3461$a091c38c95c!0388c8a1a2'.freeze
 
-  def self.generate(attributes = {}, options = {})
-    JWT.encode(attributes, HMAC_SECRET, 'HS256')
+  # `payload` is a model attributes hash (in case of using some ORM)
+  #
+  def self.generate(payload = {}, options = {})
+    JWT.encode(payload, HMAC_SECRET, 'HS256')
 
     # You can provide custom secrets if you need:
-    #   JWT.encode(attributes, options[:secret], 'HS256')
+    #   JWT.encode(payload, options[:secret], 'HS256')
     #
     # or skip any encrypting at all:
-    #   JWT.encode(attributes, nil, 'none')
+    #   JWT.encode(payload, nil, 'none')
     #
     # @see https://github.com/jwt/ruby-jwt for more examples
   end
